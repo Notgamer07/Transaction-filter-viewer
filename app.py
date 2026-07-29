@@ -42,7 +42,7 @@ def parse_bank_statement(file_path):
 
     prepares numeric columns for mathematical analysis.
     """
-    df = pd.read_csv(file_path, skiprows=8)
+    df = pd.read_csv(file_path, skiprows=9)
 
     # Clean completely empty spacer columns
     df = df.dropna(how="all", axis=1)
